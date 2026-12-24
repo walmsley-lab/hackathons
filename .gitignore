@@ -1,0 +1,15 @@
+.DS_Store
+.env
+.env.*
+!.env.example
+*.token
+*.pem
+*.key
+__pycache__/
+*.pyc
+.venv/
+node_modules/
+runs/
+recordings/
+traces/
+opponents/
